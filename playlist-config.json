@@ -15,7 +15,7 @@
     "name": "Backup 2"
   },
   "extra": [],
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "ads": {
     "enabled": false,
     "banner_code": "<script>   atOptions = {     'key' : 'f21d5c927242f1d77ddb9d8ba6a45f7e',     'format' : 'iframe',     'height' : 90,     'width' : 728,     'params' : {}   }; </script> <script src=\"https://www.highrevenueformat.com/f21d5c927242f1d77ddb9d8ba6a45f7e/invoke.js\"></script>",
@@ -39,7 +39,7 @@
     "rotation_interval_minutes": 1
   },
   "billing": {
-    "enabled": true,
+    "enabled": false,
     "price": 100,
     "original_price": 300,
     "trial_days": 3,
