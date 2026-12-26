@@ -1,13 +1,13 @@
 {
   "main": {
     "url": "https://iptv-org.github.io/iptv/languages/ben.m3u",
-    "enabled": true,
+    "enabled": false,
     "name": "Main"
   },
   "backup1": {
-    "url": "",
-    "enabled": false,
-    "name": "Backup 1"
+    "url": "https://raw.githubusercontent.com/AlexRochy/1n1-iptv-config/main/channels.m3u",
+    "enabled": true,
+    "name": "Cleaned Channels"
   },
   "backup2": {
     "url": "",
@@ -15,9 +15,9 @@
     "name": "Backup 2"
   },
   "extra": [],
-  "updated_at": "2026-10-25",
+  "updated_at": "2026-12-26",
   "ads": {
-    "enabled": true,
+    "enabled": false,
     "banner_code": "<script>   atOptions = {     'key' : 'f21d5c927242f1d77ddb9d8ba6a45f7e',     'format' : 'iframe',     'height' : 90,     'width' : 728,     'params' : {}   }; </script> <script src=\"https://www.highrevenueformat.com/f21d5c927242f1d77ddb9d8ba6a45f7e/invoke.js\"></script>",
     "interval_minutes": 5,
     "duration_seconds": 10,
@@ -25,11 +25,11 @@
     "popup_code": "<script>   atOptions = {     'key' : '22a7422a0c1abc7638ea20b17b40df5e',     'format' : 'iframe',     'height' : 250,     'width' : 300,     'params' : {}   }; </script> <script src=\"https://www.highrevenueformat.com/22a7422a0c1abc7638ea20b17b40df5e/invoke.js\"></script>",
     "popup_interval_minutes": 4,
     "popup_duration_seconds": 10,
-    "sidebar_enabled": true,
+    "sidebar_enabled": false,
     "sidebar_code": "<script>   atOptions = {     'key' : '56023ab15a360e0d57e5e074097442d2',     'format' : 'iframe',     'height' : 600,     'width' : 160,     'params' : {}   }; </script> <script src=\"https://www.highrevenueformat.com/56023ab15a360e0d57e5e074097442d2/invoke.js\"></script>",
     "sidebar_interval_minutes": 3,
     "sidebar_duration_seconds": 10,
-    "combo_enabled": true,
+    "combo_enabled": false,
     "combo_interval_minutes": 2,
     "combo_duration_seconds": 10,
     "smartlink_enabled": true,
